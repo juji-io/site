@@ -19,7 +19,7 @@ As a marketing expert pointed out, a chatbot is meant to scale out brand-custome
 
 On the other hand, [studies](https://dl.acm.org/citation.cfm?id=3300439) show that most chatbots are just bots with little chatting capabilities. For example, [one study](https://www.mediapost.com/publications/article/295718/facebookchatbotshit-70-failure-rate-as-consumer.html) shows that 70% of Facebook Messenger chatbots were unable to answer simple questions, and[ another study](https://dl.acm.org/citation.cfm?id=3025780) shows that it is still quite challenging for chatbots to handle a simple task, like scheduling a meeting. Additionally, these limitations cause “chatbot spam” — using chatbots to simply broadcast one-way messages, similar to email spam, but in the form of text messaging.
 
-Although it may take 10 to 500 years to achieve the ultimate [human-machine symbiosis](http://worrydream.com/refs/Licklider%20-%20Man-Computer%20Symbiosis.pdf) envisioned by Licklider, a practical and urgent question seems:
+Although it may take 10 to 500 years to achieve the ultimate [human-machine symbiosis](https://worrydream.com/refs/Licklider%20-%20Man-Computer%20Symbiosis.pdf) envisioned by Licklider, a practical and urgent question seems:
 
 *What can we do today to take full advantage of the good characteristics of chatbots and avoid their bad ones?*
 

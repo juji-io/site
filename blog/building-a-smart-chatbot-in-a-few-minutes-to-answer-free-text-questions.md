@@ -20,7 +20,7 @@ Chatbots come to the rescue. Here I want to show you how to build a smart chatbo
 
 ![Chatbot recognizes questions in different wording as specified; it also suggests related questions if it is unsure](/assets/uploads/qa2.png "Chatbot recognizes questions in different wording as specified; it also suggests related questions if it is unsure")
 
-Let’s use the[ Juji](http://juji.io/) platform (https://juji.io) for this task. Once you log in, click on “+ AI Helper” to create a chatbot. For this exercise, let’s use a blank template as shown below.
+Let’s use the [Juji](https://juji.io/) platform (https://juji.io) for this task. Once you log in, click on “+ AI Helper” to create a chatbot. For this exercise, let’s use a blank template as shown below.
 
 ![Create a new AI Helper and choose the blank template to start with](/assets/uploads/qa3.png "Create a new AI Helper and choose the blank template to start with")
 

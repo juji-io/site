@@ -22,7 +22,7 @@ test("public scripts prohibit inline execution, eval, and wildcard origins", () 
   assert.match(policy, /object-src 'none'/);
 });
 
-test("documentation redirects retain their query strings and public headers", async () => {
+test("documentation redirects preserve queries in Location and return an empty body", async () => {
   for (const path of ["/docs", "/docs/juji-studio?mode=help"]) {
     const request = new Request(`https://juji.io${path}`);
     const response = await docs.default(request, {
@@ -32,6 +32,7 @@ test("documentation redirects retain their query strings and public headers", as
     expected.pathname += "/";
     assert.equal(response.status, 301);
     assert.equal(response.headers.get("location"), expected.href);
+    assert.equal(await response.text(), "");
     for (const [name, value] of Object.entries(securityHeaders)) {
       assert.equal(response.headers.get(name), value);
     }
